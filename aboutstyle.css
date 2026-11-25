@@ -7,11 +7,17 @@ h1 {
 }
 .about-backhome {
     font-size: 3rem;
-    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpbq1AkbWAvt_3rLpvCbZNS3wnxefeZAyaYnlHGWXL1A&s');
+    background-color: red;
     width: 155px;
     height: 75px;
     padding: 30px;
     color: purple
+
+
+}
+.about-backhome:hover{
+    background-color: RGBA(50, 150, 100, 0.8);
+    transition: 2s;
 }
 #link2:link{
     color:blue
@@ -43,9 +49,38 @@ body {
     text-align: left; 
     background-color: black; 
 }
+.container {
+    flex-direction: column;
+    align-items: center;
+}
 #about-image {
     width: 300px;
     height: auto;
+    
+}
+#about-image:hover{
+    transform: scale(1.2) translateX(50%);
+    transition-duration: 3s;
+}
+#about-image2 {
+    width: 300px;
+    height: auto;
+    align-self: center;
+    
+}
+#about-image2:hover{
+    transform: scale(1.2) translateX(40%);
+    transition-duration: 3s;
+}
+#about-image3 {
+    width: 300px;
+    height: auto;
+    align-self: center;
+
+}
+#about-image3:hover{
+    transform: scale(1.2) translateX(30%);
+    transition-duration: 3s;
 }
 .about-text {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
@@ -58,3 +93,27 @@ body {
     font-size: 2.8rem; 
     color: rgb(58, 133, 191);
     text-decoration:underline ;}
+
+@media (max-width: 600px)
+{
+    .about-backhome:hover{
+        background-color: white;
+        transition: 2s;
+    }
+}
+
+@media (min-width: 600px), (max-width: 1024px)
+{
+    .about-backhome:hover{
+        background-color: blue;
+        transition: 2s;
+    }
+}
+@media (min-width: 1024px)
+{
+    .about-backhome:hover{
+        background-color: RGBA(50, 150, 100, 0.8);
+        transition: 2s;
+    }
+
+}
